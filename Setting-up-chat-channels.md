@@ -94,4 +94,4 @@ This will send a message to the staff channel even if your active channel is the
     nexus.channel.receive.<channel>
     nexus.channel.list
 
-**Note:** When granting the `nexus.channel.autojoin.<channel>` permission to members, don't forget that your moderators who inherit all the members permissions will autojoin that channel as well. As the owner of a server who probably got all permissions you might run into the same trouble. Anyways, there's a simple way to solve this as you basically just remove the permission from yourself/the group which is causing conflicts by adding a dash (-) in front of the permission.
+**Note:** When granting the `nexus.channel.autojoin.<channel>` permission to members, don't forget that your moderators who inherit all the members permissions will autojoin that channel as well. As the owner of a server who probably got all permissions you might run into the same trouble. Anyways, there's a simple way to solve this as you basically just have remove the permission from yourself/the group which is causing conflicts.
