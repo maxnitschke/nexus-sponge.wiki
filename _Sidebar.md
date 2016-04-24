@@ -1,2 +1,3 @@
 1. [Index](https://github.com/CuebyteGit/Nexus/wiki)
-2. [API](https://github.com/CuebyteGit/Nexus/wiki/API)
+2. [Setting up chat channels](https://github.com/CuebyteGit/Nexus/wiki/Setting-up-chat-channels)
+3. [API](https://github.com/CuebyteGit/Nexus/wiki/API)
