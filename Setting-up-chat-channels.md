@@ -56,7 +56,7 @@ As Nexus comes with a powerful chat system, there is also an option to enable ch
 
 ##Channel configuration
 
-To enable chat channels you got to set **channels** to **true**. Also, don't forget to pick a default channel at **defaultchannel** where your players will talk in by default. So lets have a closer look on what a channel contains:
+To enable chat channels you got to set **channels** to **true**. Also, don't forget to pick a default channel at the **defaultchannel** option where your players will talk in by default. So lets have a closer look on what a channel contains:
 
 **format** - This is the format of the message which allows you to use the following variables:
 
