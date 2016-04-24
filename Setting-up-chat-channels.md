@@ -1,5 +1,7 @@
 As Nexus comes with a powerful chat system, there is also an option to enable chat channels. To have a clear chat you can customize the **chat.conf** file (found in server/config/nexus/chat.conf) to fit all your needs. This is what the default **chat.conf** file looks like:
 
+###Chat.conf file
+
     channels {
         global {
             format="%cprefix%prefix&7%player%suffix%csuffix&8: &7%message"
@@ -52,9 +54,11 @@ As Nexus comes with a powerful chat system, there is also an option to enable ch
     version=1
 
 
-To enable chat channels you got to set **channels** to **true**. So lets have a closer look on what a channel contains:
+##Channel configuration
 
-1. **format** - This is the format of the message which allows you to use the following variables:
+To enable chat channels you got to set **channels** to **true**. Also, don't forget to pick a default channel at **defaultchannel** where your players will talk in by default. So lets have a closer look on what a channel contains:
+
+**format** - This is the format of the message which allows you to use the following variables:
 
 * %player - the player's name
 * %world - the world's name
@@ -64,12 +68,30 @@ To enable chat channels you got to set **channels** to **true**. So lets have a 
 * %cprefix - the channel's prefix
 * %csuffix - the channel's suffix
 
-2. **name** - the name of the channel (supports color codes).
+**name** - The name of the channel (supports color codes).
 
-**prefix/suffix** - the prefix/suffix of the channel.
+**prefix/suffix** - The prefix/suffix of the channel.
 
-**trigger**
+**trigger** - You can specify a trigger for the channel here. Lets say you're currently speaking in the global channel but want to tell your staff something really quick. In this example, the staff channel trigger is " * ". So what you do is write a message starting with " * ". Example:
 
-@Plugin(id = "example", name = "example plugin", dependencies = "required-after:Nexus")
+`*hey guys have an eye on randomguy123! i think he theft at the market place..`
 
-Thats it! You can find all the API functions [here](https://github.com/CuebyteGit/Nexus/tree/master/src/main/java/me/cuebyte/nexus/api)
+This will send a message to the staff channel even if your active channel is the global channel.
+
+**range** - Here you can pick one of three options.
+
+1. global - Will send your message to the entire server.
+2. world - Will send your message to the entire world.
+3. 0-9999 - Instead of global/world you could also give this option a number. This will send your message to all players who are a maximum of X blocks arround you.
+
+##Permissions
+
+    nexus.channel.join.<channel>
+    nexus.channel.autojoin.<channel>
+    nexus.channel.leave.<channel>
+    nexus.channel.info.<channel>
+    nexus.channel.speak.<channel>
+    nexus.channel.receive.<channel>
+    nexus.channel.list
+
+**Note:** When granting the nexus.channel.autojoin.<channel> permission to members, don't forget that your moderators who inherit all the members permissions will autojoin that channel as well. As the owner of a server who probably got all permissions you might run into the same trouble. Anyways, there's a simple way to solve this as you basically just remove the permission from yourself/the group which is causing conflicts by adding a dash (-) in front of the permission.
