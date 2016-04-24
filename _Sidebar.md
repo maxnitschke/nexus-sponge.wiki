@@ -1,1 +1,1 @@
-1. [Index](https://github.com/CuebyteGit/Nexus/wiki)
+**1. [Index](https://github.com/CuebyteGit/Nexus/wiki)**
