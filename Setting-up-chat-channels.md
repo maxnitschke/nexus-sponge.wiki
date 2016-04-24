@@ -74,7 +74,7 @@ To enable chat channels you got to set **channels** to **true**. Also, don't for
 
 **trigger** - You can specify a trigger for the channel here. Lets say you're currently speaking in the global channel but want to tell your staff something really quick. In this example, the staff channel trigger is " * ". So what you do is write a message starting with " * ". Example:
 
-`*hey guys have an eye on randomguy123! i think he theft at the market place..`
+`*keep an eye on randomguy123! i think he theft at the market place..`
 
 This will send a message to the staff channel even if your active channel is the global channel.
 
