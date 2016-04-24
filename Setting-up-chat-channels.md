@@ -54,7 +54,7 @@ As Nexus comes with a powerful chat system, there is also an option to enable ch
 
 To enable chat channels you got to set **channels** to **true**. So lets have a closer look on what a channel contains:
 
-**format** - This is the format of the message which allows you to use the following variables:
+1. **format** - This is the format of the message which allows you to use the following variables:
 
 * %player - the player's name
 * %world - the world's name
@@ -64,7 +64,7 @@ To enable chat channels you got to set **channels** to **true**. So lets have a 
 * %cprefix - the channel's prefix
 * %csuffix - the channel's suffix
 
-**name** - the name of the channel (supports color codes).
+2. **name** - the name of the channel (supports color codes).
 
 **prefix/suffix** - the prefix/suffix of the channel.
 
